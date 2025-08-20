@@ -1,0 +1,14 @@
+.product-image {
+  max-height: 200px;
+  object-fit: contain;
+  margin: auto;
+
+}
+
+.product-button {
+  height: 100px;
+  width: 100px;
+  color: blue;
+  background-color: white;
+  align-items: center;
+}
